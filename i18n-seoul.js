@@ -1,7 +1,7 @@
 // viphola.com/seoul/ — 「Seoul, privately curated.」 문구 (영어 기본 · 日本語 · 简体中文 · 繁體中文 · Español — 11-16 스페인어 숨김, main.js OFF)
 //  · 11-15 사장님 「인바운드는 한국어 필요없어」 — 서울 페이지는 한국어 없음(저장된 언어가 한국어면 영어로) · 대문은 아웃바운드 때문에 한국어 그대로
 //  · 11-17 사장님 「4박 5일로 만들어」 — 일정 카드 5장(3일차 K-뷰티 기본·4일차 쇼핑과 한강·5일차 궁궐 아침) · 「쇼핑 대신」 봉은사·별마당 · 4일차 오후 요트/리움 하나
-//  · 11-15 사장님 — 가격 표시 없음(가격 칸·옵션 값 모두 뺌) · 일정 바뀜(스파 2일차 오전·창덕궁 후원 2일차 오후·면세점 3일차 오후·백화점 명품관 4일차 오전, 모두 포함)
+//  · 11-15 사장님 — 가격 표시 없음(가격 칸·옵션 값 모두 뺌) → 🔁 11-30 「달러로 표시하되 그날 환율을 말미에」 일정 카드 아래 「From US$… per person」만 (fp.*, fromprice.js) · 일정 바뀜(스파 2일차 오전·창덕궁 후원 2일차 오후·면세점 3일차 오후·백화점 명품관 4일차 오전, 모두 포함)
 window.PAGE = 'seoul';
 window.DEFAULT_LANG = 'en';
 window.PAGE_LANGS = ['en', 'ja', 'zhs', 'zht', 'es'];   // es 는 main.js OFF 로 숨김
@@ -18,6 +18,8 @@ window.I18N = {
     'j.title': 'Seoul Wellness & Gastronomy',
     'j.meta': '5 days / 4 nights · Private, for two',
     'j.note': 'Before you send your request, you will see the full itinerary with approximate times.',
+    'fp.main': 'From {p} per person', 'fp.sub': 'Based on two guests travelling together · international flights not included · your quote confirms the final price',
+    'fp.fx': 'Exchange rate: US$1 = {r} ({src}, {d})', 'fp.base': 'base rate', 'fp.mkt': 'market rate',   // 11-30 「From US$… per person」 + 그날 환율 (fromprice.js)
     'd1.day': 'Day 1', 'd1.title': 'Arrival & rest',
     'd1.i1': 'VIP arrival assistance at Incheon', 'd1.i2': 'Private car to Four Seasons Hotel Seoul', 'd1.i3': 'Check-in and rest', 'd1.i4': 'Dinner at a Michelin-starred Korean fine-dining restaurant',
     'd2.day': 'Day 2', 'd2.title': 'Spa, palace & craft',
@@ -99,6 +101,8 @@ window.I18N = {
     'j.title': 'ソウル ウェルネス＆ガストロノミー',
     'j.meta': '4泊5日・おふたり1組のプライベート旅',
     'j.note': 'ご依頼を送信する前に、目安の時刻を入れた旅程全体をご確認いただけます。',
+    'fp.main': 'おひとり様 {p}〜', 'fp.sub': 'おふたり1組でのご旅行の場合・国際線航空券は含みません・最終金額はお見積りで確定します',
+    'fp.fx': '為替レート US$1 = {r}（{d}の{src}）', 'fp.base': '売買基準率', 'fp.mkt': '市場レート',
     'd1.day': '1日目', 'd1.title': '到着とくつろぎ',
     'd1.i1': '仁川空港でのVIP到着アシスト', 'd1.i2': '専用車でフォーシーズンズ ホテル ソウルへ', 'd1.i3': 'チェックイン、ご休憩', 'd1.i4': 'ミシュラン星付きの韓国料理ファインダイニングでディナー',
     'd2.day': '2日目', 'd2.title': 'スパ、宮殿と工芸',
@@ -180,6 +184,8 @@ window.I18N = {
     'j.title': '首尔养生美食之旅',
     'j.meta': '5天4晚 · 两位专属的私人行程',
     'j.note': '发送申请之前，您可以先查看标有预估时间的完整行程。',
+    'fp.main': '每人 {p} 起', 'fp.sub': '按两位同行计算 · 不含国际机票 · 最终价格以报价为准',
+    'fp.fx': '汇率 US$1 = {r}（{d} {src}）', 'fp.base': '基准汇率', 'fp.mkt': '市场汇率',
     'd1.day': '第1天', 'd1.title': '抵达与休憩',
     'd1.i1': '仁川机场 VIP 入境礼宾服务', 'd1.i2': '专车前往首尔四季酒店', 'd1.i3': '办理入住，稍事休息', 'd1.i4': '于米其林星级韩式高级餐厅享用晚餐',
     'd2.day': '第2天', 'd2.title': '水疗、宫殿与工艺',
@@ -261,6 +267,8 @@ window.I18N = {
     'j.title': '首爾養生美食之旅',
     'j.meta': '5天4夜 · 兩位專屬的私人行程',
     'j.note': '送出申請之前，您可以先查看標有預估時間的完整行程。',
+    'fp.main': '每人 {p} 起', 'fp.sub': '以兩位同行計算 · 不含國際機票 · 最終價格以報價為準',
+    'fp.fx': '匯率 US$1 = {r}（{d} {src}）', 'fp.base': '基準匯率', 'fp.mkt': '市場匯率',
     'd1.day': '第1天', 'd1.title': '抵達與休憩',
     'd1.i1': '仁川機場 VIP 入境禮賓服務', 'd1.i2': '專車前往首爾四季酒店', 'd1.i3': '辦理入住，稍事休息', 'd1.i4': '於米其林星級韓式高級餐廳享用晚餐',
     'd2.day': '第2天', 'd2.title': '水療、宮殿與工藝',
@@ -342,6 +350,8 @@ window.I18N = {
     'j.title': 'Seúl: bienestar y gastronomía',
     'j.meta': '5 días / 4 noches · Privado, para dos',
     'j.note': 'Antes de enviar su solicitud, verá el itinerario completo con los horarios aproximados.',
+    'fp.main': 'Desde {p} por persona', 'fp.sub': 'Para dos viajeros · vuelos internacionales no incluidos · el precio final se confirma en su presupuesto',
+    'fp.fx': 'Tipo de cambio: US$1 = {r} ({src}, {d})', 'fp.base': 'tipo de referencia', 'fp.mkt': 'tipo de mercado',
     'd1.day': 'Día 1', 'd1.title': 'Llegada y descanso',
     'd1.i1': 'Asistencia VIP a la llegada en Incheon', 'd1.i2': 'Traslado en coche privado al Four Seasons Hotel Seoul', 'd1.i3': 'Registro en el hotel y descanso', 'd1.i4': 'Cena en un restaurante coreano de alta cocina con estrella Michelin',
     'd2.day': 'Día 2', 'd2.title': 'Spa, palacio y artesanía',
