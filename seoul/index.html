@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="../style.css?v=1130fp">
+<link rel="stylesheet" href="../style.css?v=1130fi">
 <link rel="stylesheet" href="../pamphlet.css?v=1123ul">
 <script src="../px.js?v=1121px"></script>
 </head>
@@ -141,9 +141,12 @@ privately curated.</h1>
       </div>
       <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="from-price" id="from-price" hidden>   <!-- 11-30 사장님 「달러로 표시하되 그날그날의 환율을 말미에」 — 1인 1,300만 원 ÷ 그날 환율 (fromprice.js) -->
-        <p class="fp-main" id="fp-main"></p>
-        <p class="fp-sub" data-i18n="fp.sub">Based on two guests travelling together · international flights not included · your quote confirms the final price</p>
-        <p class="fp-fx" id="fp-fx"></p>
+        <div class="fp-text">
+          <p class="fp-main" id="fp-main"></p>
+          <p class="fp-sub" data-i18n="fp.sub">Based on two guests travelling together · international flights not included · your quote confirms the final price</p>
+          <p class="fp-fx" id="fp-fx"></p>
+        </div>
+        <img class="fp-pic" src="../img/fp_palace_throne_sq.jpg" alt="" loading="lazy">   <!-- 11-30 사장님 「10,000달러 옆 여백에 고궁박물관 붉은 어좌 사진을 정사각형으로 문단 높이에 맞춰」 — 관광공사 129811(1유형), day4_palace_museum.jpg 에서 자름 -->
       </div>
       <p class="note" data-i18n="j.note">Before you send your request, you will see the full itinerary with approximate times.</p>
     </div>
@@ -434,7 +437,7 @@ privately curated.</h1>
 <script src="../brands.js?v=1116hm"></script>
 <script src="../request.js?v=1121gj"></script>
 <script src="../dtl.js?v=1118cl"></script>
-<script src="../fromprice.js?v=1130fp"></script>   <!-- 11-30 「From US$… per person」 + 그날 환율 -->
+<script src="../fromprice.js?v=1130fi"></script>   <!-- 11-30 「From US$… per person」 + 그날 환율 -->
 <script src="../early.js?v=1121px"></script>
 <script src="../pamphlet.js?v=1128gy"></script>
 <script src="../vtrack.js?v=1126vt"></script>   <!-- 11-26 사장님 「가」 손님 동선 기록 → 허브 /vt -->
