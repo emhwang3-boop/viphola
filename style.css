@@ -692,3 +692,15 @@ html:is([lang="ko"], [lang="ja"], [lang="zh-Hans"], [lang="zh-Hant"]) .door-soon
 .pre-open .hero-copy { padding-top: 78px; }
 .pre-open #request, .pre-open #process { scroll-margin-top: 38px; }
 @media (max-width: 640px) { .pre-band { font-size: 12px; gap: 2px 12px; letter-spacing: .03em; } }
+
+/* 11-30 사장님 「달러로 표시하되 그날그날의 환율을 말미에」 — 서울 일정 카드 아래 「From US$… per person」 (fromprice.js) */
+.from-price { margin-top: 40px; padding-top: 26px; border-top: 1px solid var(--line); }
+.from-price .fp-main { margin: 0; font: 400 calc(20px * var(--hs) + 4px)/1.4 var(--serif); color: var(--navy); }
+.from-price .fp-usd { font-weight: 600; font-size: 1.35em; letter-spacing: .01em; color: var(--navy); margin: 0 .12em; }
+.from-price .fp-sub { margin: 8px 0 0; font-size: 14px; color: var(--ink-2); }
+.from-price .fp-fx { margin: 6px 0 0; font-size: 12.5px; color: var(--ink-3); }
+.from-price + .note { margin-top: 22px; }
+@media (max-width: 720px) {
+  .from-price { margin-top: 30px; padding-top: 20px; }
+  .from-price .fp-main { font-size: calc(18px * var(--hs) + 4px); }
+}
