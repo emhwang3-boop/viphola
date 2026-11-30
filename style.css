@@ -704,3 +704,12 @@ html:is([lang="ko"], [lang="ja"], [lang="zh-Hans"], [lang="zh-Hant"]) .door-soon
   .from-price { margin-top: 30px; padding-top: 20px; }
   .from-price .fp-main { font-size: calc(18px * var(--hs) + 4px); }
 }
+/* 11-30 사장님 「10,000달러 옆 여백에 붉은 어좌 사진을 정사각형으로 문단 높이에 맞춰」 — 글 왼쪽 · 사진 오른쪽, 사진 높이 = 글 높이 */
+.from-price { display: flex; align-items: stretch; gap: 32px; }
+.from-price[hidden] { display: none; }
+.from-price .fp-text { flex: 0 1 auto; min-width: 0; }
+.from-price .fp-pic { flex: none; align-self: flex-start; width: 104px; height: 104px; object-fit: cover; display: block; }   /* 크기는 fromprice.js 가 글 높이에 맞춤(폰은 96px) */
+@media (max-width: 720px) {
+  .from-price { gap: 16px; }
+  .from-price .fp-pic { width: 96px; height: 96px; }
+}
