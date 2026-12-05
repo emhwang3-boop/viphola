@@ -260,6 +260,9 @@ fieldset.f { border: 0; padding: 0; margin: 0; }
 .gate-head h1 { font-family: var(--serif); font-weight: 500; font-size: calc(clamp(44px, 4.6vw, 68px) * var(--hs)); line-height: 1.12; letter-spacing: -.01em; }
 .gate-head p { margin: 16px auto 0; max-width: 40em; font-size: 16.5px; color: var(--ink-2); }
 .doors { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+/* 12-05 사장님 「스페인어권 아웃바운드 대문 잠시 숨김」 — 문 하나일 때 원래 한 칸 너비로 가운데 */
+.door[hidden] { display: none; }
+.doors.one { grid-template-columns: minmax(0, 572px); justify-content: center; }
 .door {
   position: relative; display: flex; flex-direction: column; justify-content: flex-end;
   min-height: 520px; height: 58vh; max-height: 620px; overflow: hidden; text-decoration: none; color: var(--ivory);
