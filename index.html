@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>VIPHola.com — Private journeys</title>
-<meta name="description" content="Private travel, arranged with care — into Korea, and out to the Spanish-speaking world.">
+<meta name="description" content="Private travel to Korea, arranged with care.">
 <meta name="theme-color" content="#F7F3EA">
 <link rel="icon" href="img/mugunghwa-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Sans:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+KR:wght@400;500;600&family=Noto+Serif+JP:wght@400;500;600&family=Noto+Sans+SC:wght@300;400;500&family=Noto+Sans+TC:wght@300;400;500&family=Noto+Serif+SC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css?v=1121gj">
+<link rel="stylesheet" href="style.css?v=1205ho">
 <script src="px.js?v=1121px"></script>
 </head>
 <body data-page="gate" class="gate">
@@ -43,9 +43,9 @@
 <main class="gate-main wrap">
   <div class="gate-head">
     <h1 data-i18n="g.title">Choose your journey</h1>
-    <p data-i18n="g.lead">Private travel, arranged with care — into Korea, and out to the Spanish-speaking world.</p>
+    <p data-i18n="g.lead">Private travel to Korea, arranged with care.</p>
   </div>
-  <div class="doors" id="doors">
+  <div class="doors one" id="doors">   <!-- 12-05 사장님 「스페인어권 아웃바운드 대문을 잠시 숨겨」 — 다시 열 때: 「one」 빼고 아래 door-out 의 hidden 빼기 -->
     <!-- 인바운드 문 -->
     <a class="door door-in" id="door-in" href="seoul/">
       <img class="door-img" src="img/gate_hyangwonjeong_spring.jpg" alt="Hyangwonjeong Pavilion in spring, Gyeongbokgung Palace">
@@ -59,7 +59,7 @@
       </span>
     </a>
     <!-- 아웃바운드 문 (준비 중) — 대문 언어와 상관없이 늘 한국어 -->
-    <a class="door door-out" id="door-out" href="spanish/" lang="ko">
+    <a class="door door-out" id="door-out" href="spanish/" lang="ko" hidden>
       <!-- 페루(마추픽추)·볼리비아(우유니) 사진 반반 — 마추픽추 위키미디어 공용 CC BY-SA · 우유니 iStock 구매(11-16), 출처는 img/credits.json -->
       <span class="door-photos n3" aria-hidden="true">   <!-- 11-18 사장님 — 멕시코(치첸이트사)·볼리비아(우유니)·페루(마추픽추) 가나다순 -->
         <img src="img/outbound_chichenitza.jpg" alt="">
@@ -95,7 +95,7 @@
   </div><div class="bizinfo" data-treg="1"></div><p class="vcnt" id="vcnt"></p></div>
 </footer>
 
-<script src="i18n-gate.js?v=1117n5"></script>
+<script src="i18n-gate.js?v=1205ho"></script>
 <script src="bizinfo.js?v=1117tr"></script>
 <script src="main.js?v=1116vc"></script>
 </body>
